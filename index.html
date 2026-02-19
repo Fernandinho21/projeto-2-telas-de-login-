@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Acesso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="tela-cadastro" class="container">
+        <div class="card">
+            <h2>Criar Conta</h2>
+            <input type="email" id="cad-email" placeholder="E-mail">
+            <input type="text" id="cad-cpf" placeholder="CPF (000.000.000-00)" maxlength="14" oninput="mascaraCPF(this)">
+            <input type="password" id="cad-senha" placeholder="Senha">
+            
+            <button onclick="salvarECadastrar()">Cadastrar</button>
+            <p class="switch-text">Já tem conta? <a href="#" onclick="alternarTelas()">Faça Login</a></p>
+        </div>
+    </div>
+
+    <div id="tela-login" class="container hidden">
+        <div class="card">
+            <h2>Login</h2>
+            <p style="font-size: 0.9rem; color: #666;">Entre com seu E-mail ou CPF</p>
+            <input type="text" id="login-id" placeholder="E-mail ou CPF">
+            <input type="password" id="login-senha" placeholder="Senha">
+            
+            <button onclick="autenticar()" class="btn-success">Entrar</button>
+            <p class="switch-text">Não tem conta? <a href="#" onclick="alternarTelas()">Cadastre-se</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
